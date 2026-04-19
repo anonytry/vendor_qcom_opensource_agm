@@ -21,7 +21,7 @@ qtiaudio_dynamic_log_default {
             cflags: ["-DDYNAMIC_LOG_ENABLED"],
             header_libs: [],
             include_dirs: [],
-            shared_libs: [],
+            shared_libs: ["liblx-osal", ],
         },
     },
 }
